@@ -89,7 +89,7 @@ ncr_ride_bookings
 
 #### Model View
 
-![Data Model](Screenshots/DataModeling.png)
+![Data Model](screenshots/DataModeling.png)
 
 The model contains booking-level information, including customer details, vehicle categories, locations, payment methods, cancellation details, and ratings.
 
