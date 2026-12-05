@@ -312,6 +312,8 @@ Uber-Ride-Bookings-Analysis
 - Explore booking completion trends across different vehicle categories.
 
 ---
+### Dashboard
+![Uber Analytics Dashboard](screenshots/Dashboard.gif)
 
 #### Author
 
