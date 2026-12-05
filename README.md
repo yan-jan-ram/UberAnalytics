@@ -210,7 +210,7 @@ The Power BI report consists of five analytical pages.
 
 ### 1. Overall Dashboard
 
-![Overall Dashboard](Screenshots/Overall.png)
+![Overall Dashboard](screenshots/Overall.png)
 
 #### Shows platform-level KPIs and booking performance:
 
@@ -222,7 +222,7 @@ The Power BI report consists of five analytical pages.
 
 ### 2. Vehicle Type Analysis
 
-![Vehicle Type Dashboard](Screenshots/VehicleType.png)
+![Vehicle Type Dashboard](screenshots/VehicleType.png)
 
 #### Highlights:
 
@@ -234,7 +234,7 @@ The Power BI report consists of five analytical pages.
 
 ### 3. Revenue Analysis
 
-![Revenue Dashboard](Screenshots/Revenue.png)
+![Revenue Dashboard](screenshots/Revenue.png)
 
 #### Focus areas:
 
@@ -246,7 +246,7 @@ The Power BI report consists of five analytical pages.
 
 ### 4. Cancellation Analysis
 
-![Cancellation Dashboard](Screenshots/Cancellation.png)
+![Cancellation Dashboard](screenshots/Cancellation.png)
 
 #### Key analysis:
 
@@ -261,7 +261,7 @@ The Power BI report consists of five analytical pages.
 
 ### 5. Ratings Analysis
 
-![Ratings Dashboard](Screenshots/Ratings.png)
+![Ratings Dashboard](screenshots/Ratings.png)
 
 #### Insights:
 
