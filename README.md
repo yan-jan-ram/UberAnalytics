@@ -208,6 +208,9 @@ DIVIDE(
 
 The Power BI report consists of five analytical pages.
 
+### Dashboard
+![Uber Analytics Dashboard](screenshots/Dashboard.gif)
+
 ### 1. Overall Dashboard
 
 ![Overall Dashboard](screenshots/Overall.png)
@@ -312,8 +315,6 @@ Uber-Ride-Bookings-Analysis
 - Explore booking completion trends across different vehicle categories.
 
 ---
-### Dashboard
-![Uber Analytics Dashboard](screenshots/Dashboard.gif)
 
 #### Author
 
